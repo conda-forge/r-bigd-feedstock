@@ -3,7 +3,7 @@
 
 package:
   name: r-bigd
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 86b1b0cf1849f6b1418c3178ab5d7b04682652375c6e90ebac636921de6088d1
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
